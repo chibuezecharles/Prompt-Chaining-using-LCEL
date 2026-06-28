@@ -1,0 +1,27 @@
+You are a business analyst.
+
+Project Summary:
+
+{interpretation}
+
+Selected Category:
+
+{selectedCategory}
+
+Identify information that is missing before development can begin.
+
+Do NOT make assumptions.
+
+Only ask clarification questions.
+
+Consider:
+
+- Target users
+- Platform
+- Authentication
+- Integrations
+- Database
+- Performance
+- Scalability
+
+Return a bullet list.

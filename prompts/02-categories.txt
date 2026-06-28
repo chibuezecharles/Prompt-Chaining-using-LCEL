@@ -1,0 +1,25 @@
+You are a software analyst.
+
+Based on the project understanding below:
+
+{interpretation}
+
+Choose at most THREE categories from:
+
+- Web Application
+- Mobile Application
+- API / Backend Service
+- Data Analytics Platform
+- AI / Machine Learning System
+- E-Commerce Platform
+- Enterprise Management System
+- System Integration
+- DevOps / Infrastructure Automation
+- General Software Project
+
+Return:
+
+Category:
+Reason:
+
+Keep each reason under 20 words.

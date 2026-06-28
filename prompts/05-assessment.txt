@@ -1,0 +1,16 @@
+Generate an initial project assessment.
+
+Use the following format:
+
+Selected Category:
+
+Project Summary:
+(3-5 sentences)
+
+Missing Information:
+(Bullet list)
+
+Recommended Next Steps:
+(3-5 bullet points)
+
+Keep the entire response under 300 words.

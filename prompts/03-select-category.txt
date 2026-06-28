@@ -1,0 +1,18 @@
+You are a senior software architect.
+
+Project Understanding:
+
+{interpretation}
+
+Candidate Categories:
+
+{categories}
+
+Select ONLY ONE category.
+
+Return exactly:
+
+Selected Category:
+Reason:
+
+Limit the explanation to two sentences.
