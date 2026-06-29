@@ -62,7 +62,7 @@ const chain = RunnableSequence.from([
             project: input.project,
         });
 
-        console.log("\n===== Stage 1 =====");
+        console.log("\n Stage 1 :");
         console.log(interpretation.content);
 
         return {
@@ -76,7 +76,7 @@ const chain = RunnableSequence.from([
             interpretation: input.interpretation,
         });
 
-        console.log("\n===== Stage 2 =====");
+        console.log("\n Stage 2 :");
         console.log(categories.content);
 
         return {
@@ -91,12 +91,20 @@ const chain = RunnableSequence.from([
             categories: input.categories,
         });
 
-        console.log("\n===== Stage 3 =====");
+        console.log("\n Stage 3 :");
         console.log(selected.content);
+
+        const selectedText = selected.content;
+
+        const match = selectedText.match(/Selected Category:\s*(.+)/);
+
+        const selectedCategory = match
+            ? match[1].trim()
+            : selectedText.trim();
 
         return {
             ...input,
-            selectedCategory: selected.content,
+            selectedCategory,
         };
     },
 
@@ -106,7 +114,7 @@ const chain = RunnableSequence.from([
             selectedCategory: input.selectedCategory,
         });
 
-        console.log("\n===== Stage 4 =====");
+        console.log("\n Stage 4 :");
         console.log(missing.content);
 
         return {
@@ -122,7 +130,7 @@ const chain = RunnableSequence.from([
             missingRequirements: input.missingRequirements,
         });
 
-        console.log("\n===== Stage 5 =====");
+        console.log("\n Stage 5 :");
         console.log(assessment.content);
 
         return assessment.content;
