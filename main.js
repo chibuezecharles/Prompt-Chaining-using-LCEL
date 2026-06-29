@@ -129,6 +129,12 @@ const chain = RunnableSequence.from([
     },
 ]);
 
-await chain.invoke({
+try {
+  await chain.invoke({
     project,
-});
+  });
+} catch (err) {
+  console.error("Prompt chain failed:");
+  console.error(err);
+  process.exit(1);
+}
